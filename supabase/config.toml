@@ -1,0 +1,7 @@
+project_id = "knhnzzkyctskkgqfprsz"
+
+[functions.create-cashfree-order]
+verify_jwt = false
+
+[functions.verify-cashfree-payment]
+verify_jwt = false
